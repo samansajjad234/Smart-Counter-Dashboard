@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Counter Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="stylesheet" href="D:\Week 3\day 2.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="material-icons">dashboard</span>
+            <h2>CounterPro</h2>
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <span class="material-icons">home</span>
+                Dashboard
+            </li>
+
+            <li>
+                <span class="material-icons">analytics</span>
+                Analytics
+            </li>
+
+            <li>
+                <span class="material-icons">history</span>
+                History
+            </li>
+
+            <li>
+                <span class="material-icons">settings</span>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main -->
+
+    <main>
+
+        <header>
+
+            <div>
+                <h1>Smart Counter Dashboard</h1>
+                <p id="time"></p>
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <span class="material-icons icon blue">
+                    functions
+                </span>
+
+                <h3>Counter</h3>
+
+                <h1 id="count">0</h1>
+
+            </div>
+
+
+            <div class="card">
+
+                <span class="material-icons icon green">
+                    touch_app
+                </span>
+
+                <h3>Total Operations</h3>
+
+                <h1 id="operations">0</h1>
+
+            </div>
+
+        </section>
+
+
+        <!-- Buttons -->
+
+        <section class="buttons">
+
+            <button onclick="increase()">
+                +1
+            </button>
+
+            <button onclick="decrease()">
+                -1
+            </button>
+
+            <button onclick="increaseFive()">
+                +5
+            </button>
+
+            <button onclick="decreaseFive()">
+                -5
+            </button>
+
+            <button class="reset" onclick="resetCounter()">
+                Reset
+            </button>
+
+        </section>
+
+
+        <!-- History -->
+
+        <section class="history">
+
+            <h2>Action History</h2>
+
+            <ul id="historyList">
+
+            </ul>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="D:\Week 3\day 2.js"></script>
+
+</body>
+
+</html>
